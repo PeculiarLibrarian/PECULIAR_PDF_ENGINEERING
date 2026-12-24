@@ -1,0 +1,4 @@
+
+# Local editing and recovery backups
+*.bak*
+*.backup*
