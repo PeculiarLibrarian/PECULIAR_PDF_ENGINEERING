@@ -1,0 +1,74 @@
+# Loader Production Baseline
+
+## Workload
+
+- Document: EAAG 2023 Annual Report
+- Pages: 67
+- PDF version: 1.7
+- Outline present: No
+- Bookmark count: 0
+- Execution mode: Direct Loader invocation
+- RDF model: Isolated in-memory Jena model
+
+## Measured Results
+
+| Metric | Baseline |
+|---|---:|
+| Loader execution time | 399.694704 seconds |
+| RDF triples produced | 4,881,830 |
+| Pages processed | 67 |
+
+## Measurement Scope
+
+The measurement covers the direct invocation of
+`extract-physical-observations!`.
+
+It excludes complete pipeline execution and shared TDB2 publication.
+
+## Interpretation
+
+The measured execution time is approximately 6 minutes and 40 seconds.
+
+This is the initial production baseline. It does not yet identify
+the relative cost of PDF text extraction, visual stream scanning,
+or RDF materialization.
+
+## Performance Targets
+
+The following are proposed engineering milestones, not measured results
+or guarantees:
+
+- Milestone 1: 240 seconds or less.
+- Milestone 2: 120 seconds or less.
+- Stretch objective: 60 seconds or less, subject to fidelity.
+
+## Workload Identity
+
+- Source file: `2023-Annual-Report.pdf`
+- SHA-256: `7dd5605295e63ae55dcbfdf7f853b79612827522b91537b34f2d4db8d7e69875`
+- File size: 1,464,075 bytes
+- Measurement date: 2026-12-22
+
+## Execution Environment
+
+- Java: OpenJDK 21.0.11
+- Maven: 3.9.14
+- JVM initial heap: 256 MiB
+- JVM maximum heap: 2 GiB
+- Execution mode: direct Clojure invocation of the Loader
+- Model: isolated in-memory Jena model
+- GC log: `target/loader-baseline-gc.log`
+
+## Measurement Limitations
+
+This baseline represents one recorded execution. It is not a statistical
+performance distribution and does not establish repeatability across runs.
+
+The measurement does not isolate the costs of individual Loader operations.
+No optimization has yet been evaluated against this baseline.
+
+## Validation Status
+
+Production baseline recorded with verified source identity and runtime
+environment. Stage timings, repeatability analysis, and independent
+fidelity comparison remain pending.

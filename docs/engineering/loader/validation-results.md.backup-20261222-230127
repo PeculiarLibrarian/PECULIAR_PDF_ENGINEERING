@@ -1,0 +1,21 @@
+# Loader Validation Results
+
+## Status
+
+Production baseline completed.
+Optimization and comparative validation pending.
+
+## Required Evidence
+
+- Production PDF identity and integrity hash.
+- Page count and extraction result.
+- RDF triple count.
+- Regression test results.
+- Before-and-after performance measurements.
+- Evidence that source observations and semantic properties are preserved.
+
+## Acceptance Criteria
+
+The Loader must satisfy its source-evidence contract, preserve required
+observations, avoid regressions, and meet the agreed performance objective
+before independent acceptance.

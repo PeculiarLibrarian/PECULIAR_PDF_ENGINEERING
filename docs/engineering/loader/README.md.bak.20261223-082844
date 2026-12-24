@@ -1,0 +1,25 @@
+# Loader Engineering Record
+
+## Objective
+
+Establish the Loader's responsibilities, baseline performance,
+bottleneck profile, optimization decisions, and independent validation.
+
+## Current Investigation
+
+The Loader is being measured against the actual EAAG 2023 Annual Report PDF.
+
+## Investigation Sequence
+
+1. Record the production baseline.
+2. Measure the principal Loader operations independently.
+3. Identify the dominant costs.
+4. Evaluate optimization alternatives.
+5. Record accepted architectural decisions.
+6. Implement and benchmark changes.
+7. Validate output fidelity and regression behavior.
+8. Record the layer acceptance decision.
+
+## Acceptance
+
+The Loader is not yet independently accepted.
