@@ -17,3 +17,8 @@ about the engineering work, not the private implementation.
 - [Benchmark methodology](docs/benchmarks/methodology.md)
 - [Loader engineering](docs/engineering/loader/README.md)
 - [Loader validation results](docs/engineering/loader/validation-results.md)
+
+## Public test specifications
+
+- [Test documentation](tests/README.md)
+- [PDF Loader behavioural contract](tests/loader-contract.md)
