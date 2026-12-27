@@ -15,6 +15,7 @@ and documented before integration into the complete pipeline.
 - `architecture/`: system architecture and layer responsibilities.
 - `architecture/decisions/`: permanent Architectural Decision Records.
 - `engineering/`: layer-specific engineering records.
+  - `engineering/financial-assertions/`: Financial Assertion Expert behaviour, evidence handling, and validation scope.
 - `benchmarks/`: benchmark methodology and comparable performance evidence.
 
 ## Engineering Governance

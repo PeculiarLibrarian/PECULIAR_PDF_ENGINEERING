@@ -17,6 +17,8 @@ about the engineering work, not the private implementation.
 - [Benchmark methodology](docs/benchmarks/methodology.md)
 - [Loader engineering](docs/engineering/loader/README.md)
 - [Loader validation results](docs/engineering/loader/validation-results.md)
+- [Financial Assertion Expert](docs/engineering/financial-assertions/README.md)
+- Software citation metadata: [CITATION.cff](CITATION.cff)
 
 ## Public test specifications
 

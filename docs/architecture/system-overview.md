@@ -40,5 +40,49 @@ semantic constraints, or evidence-preservation requirements.
 
 ## 5. Status
 
-Initial architectural description. Individual layer contracts and
-architectural decisions remain subject to formal review and acceptance.
+Implemented architectural overview. The runtime contains the staged
+processing components described above. The implementation status of individual
+contracts and the validation status of integrated processing remain distinct
+engineering concerns.
+
+## 6. Semantic Representation
+
+The runtime uses RDF as its semantic representation. Structural processing
+stages operate on a shared Apache Jena Model rather than exchanging independent
+JSON or JSON-LD representations.
+
+The Loader is responsible for reading PDF source material and establishing
+documentary evidence. Subsequent stages enrich the shared RDF model with
+physical, spatial, textual, tabular, hierarchical, relational, and interpretive
+representations.
+
+Source evidence and its document context are intended to remain traceable
+through downstream processing. Semantic correctness and evidence preservation
+take precedence over performance optimization.
+
+## 7. Validation and Persistence
+
+SHACL validation is used to enforce applicable semantic constraints at the
+defined validation boundary. The Financial Assertion Expert performs
+downstream financial evidence and assertion analysis.
+
+The runtime uses Apache Jena TDB2 for persistent RDF storage and Apache Jena
+Fuseki for serving the published dataset. Persistence validation is distinct
+from successful in-memory extraction: publication must also establish that
+the stored dataset can be reopened and verified.
+
+## 8. Implementation and Evidence Status
+
+The existence of a processing component does not, by itself, establish that
+the complete pipeline has passed production validation.
+
+Engineering claims are classified separately as:
+- Implemented: the corresponding runtime component or mechanism exists.
+- Regression-tested: the specified behaviour has passed its identified tests.
+- Integration-validated: the components have passed the identified integrated
+  execution and persistence checks.
+- Not established: available evidence does not yet support the claim.
+
+Performance results must identify their workload, execution conditions, and
+measurement scope. A Loader measurement must not be represented as a complete
+pipeline benchmark.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or its engineering work in research,
+  publications, or other scholarly work, please cite it as follows.
+title: "PECULIAR PDF Engineering"
+type: software
+authors:
+  - family-names: Gitandu
+    given-names: Samuel Muriithi
+repository-code: "https://github.com/PeculiarLibrarian/PECULIAR_PDF_ENGINEERING"
+abstract: >-
+  Public engineering documentation for the PECULIAR PDF processing project,
+  recording its architecture, engineering decisions, benchmark methodology,
+  performance investigations, and validation findings.
+keywords:
+  - PDF processing
+  - semantic engineering
+  - financial documentary knowledge
+  - software engineering
