@@ -24,3 +24,14 @@ about the engineering work, not the private implementation.
 
 - [Test documentation](tests/README.md)
 - [PDF Loader behavioural contract](tests/loader-contract.md)
+
+## Documentation licence
+
+Unless otherwise indicated, original documentation and public engineering
+and test specifications in this repository are licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+This licence does not apply to third-party material or to the separately
+maintained private PECULIAR PDF Runtime and semantic-model repositories.
+It grants no access to or rights in those repositories or their contents.
+Project names, logos, and trademarks are not licensed by this notice.

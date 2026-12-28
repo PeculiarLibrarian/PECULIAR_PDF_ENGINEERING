@@ -4,6 +4,9 @@ message: >-
   publications, or other scholarly work, please cite it as follows.
 title: "PECULIAR PDF Engineering"
 type: software
+version: 0.1.0
+date-released: 2026-12-28
+license: CC-BY-4.0
 authors:
   - family-names: Gitandu
     given-names: Samuel Muriithi
