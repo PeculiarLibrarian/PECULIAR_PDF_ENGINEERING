@@ -7,6 +7,7 @@ type: software
 version: 0.1.0
 date-released: 2026-12-28
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25712751"
 authors:
   - family-names: Gitandu
     given-names: Samuel Muriithi

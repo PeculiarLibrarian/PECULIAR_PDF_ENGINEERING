@@ -35,3 +35,11 @@ This licence does not apply to third-party material or to the separately
 maintained private PECULIAR PDF Runtime and semantic-model repositories.
 It grants no access to or rights in those repositories or their contents.
 Project names, logos, and trademarks are not licensed by this notice.
+
+## How to cite
+
+Gitandu, S. M. (2026). *PECULIAR PDF Engineering* (Version v0.1.0)
+[Computer software]. Zenodo.
+[https://doi.org/10.5281/zenodo.25712751](https://doi.org/10.5281/zenodo.25712751)
+
+For citation metadata, see [CITATION.cff](CITATION.cff).
