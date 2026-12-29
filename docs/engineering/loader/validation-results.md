@@ -2,9 +2,9 @@
 
 ## 1. Assessment Summary
 
-The PECULIAR PDF Loader has completed independent synthetic-PDF regression testing and production-document evaluation.
+The PECULIAR PDF Loader has completed internal synthetic-PDF regression testing and production-document evaluation.
 
-The results establish functional regression coverage, preservation of observed production output counts across the evaluated runs, and compliance with the current single-document operational execution ceiling for the EAAG workload.
+The results document functional regression coverage, preservation of observed production output counts across the evaluated runs, and EAAG execution times below the previously documented internal 600-second single-document threshold.
 
 Production performance improvement from RDF statement buffer pre-sizing remains inconclusive.
 
@@ -17,15 +17,15 @@ The Loader is evaluated against the following criteria:
 - Correct RDF relationships and physical page metadata.
 - Deterministic RDF graph output for identical synthetic input.
 - Rejection of invalid extraction inputs.
-- Compliance with the current single-document operational execution objective.
+- Execution below the previously documented internal 600-second single-document threshold for the evaluated EAAG workload.
 
 Performance improvement is evaluated separately from functional correctness. Meeting the operational execution ceiling does not establish an optimization benefit or production-scale batch throughput.
 
-## 3. Independent Synthetic-PDF Regression Suite
+## 3. Synthetic-PDF Regression Suite
 
 **Date:** 2026-12-23
 
-**Test file:** `src/test/clojure/com/peculiarlibrarian/runtime/pdf/loader_regression_test.clj`
+**Test source:** Maintained in the private runtime repository; not included in this public engineering record.
 
 **Fixture:** Deterministic synthetic two-page PDF generated with PDFBox 3.0.1.
 
@@ -40,7 +40,7 @@ Performance improvement is evaluated separately from functional correctness. Mee
 | Failures | 0 |
 | Errors | 0 |
 | RDF statements per extraction | 1,484 |
-| Independent extraction runs observed | 3 |
+| Separate extraction runs observed | 3 |
 
 ### 3.2 Coverage
 
@@ -50,10 +50,10 @@ The suite exercises the public `loader/extract-physical-observations!` entry poi
 - Page count, ordering, sequence positions, and page membership.
 - MediaBox and CropBox resources.
 - Page text and text-position observations, including Unicode.
-- Deterministic RDF graph output across independent extractions.
+- Deterministic RDF graph output across separate extractions.
 - Rejection of a missing PDF and a blank document URI.
 
-Each observed extraction produced 1,484 RDF statements. Repeated extraction into independent models produced isomorphic RDF graphs.
+Each observed extraction produced 1,484 RDF statements. Repeated extraction into separate in-memory models produced isomorphic RDF graphs. These were internal project regression tests; the separate models do not constitute independent external verification.
 
 ### 3.3 Limitations
 
@@ -73,7 +73,7 @@ In particular, the suite does not establish coverage of image extraction, graphi
 
 **SHA-256:** `7dd5605295e63ae55dcbfdf7f853b79612827522b91537b34f2d4db8d7e69875`
 
-Two independent pre-sized Loader executions were evaluated using direct extraction into isolated in-memory Jena models.
+Two separate pre-sized Loader executions were evaluated using direct extraction into isolated in-memory Jena models.
 
 ### 4.1 Output Fidelity Measurements
 
@@ -124,7 +124,7 @@ No production optimization benefit is claimed.
 | Production page-count consistency | PASS |
 | Production RDF statement-count consistency | PASS |
 | Production final triple-count consistency | PASS |
-| Single-document operational execution objective | PASS for evaluated EAAG workload |
+| Previously documented internal 600-second threshold | PASS for evaluated EAAG workload |
 | Repeatable pre-sizing performance improvement | INCONCLUSIVE |
 | Large-scale batch throughput | NOT ESTABLISHED |
 
@@ -140,10 +140,12 @@ These are separate performance and scalability objectives. They are not implied 
 
 ## 8. Acceptance Decision
 
-**The PDF Loader satisfies its current functional, regression, and single-document operational acceptance criteria.**
+**The available evidence supports the documented Loader contract for the tested synthetic fixture and records the single-document execution results for the evaluated EAAG workload only.**
 
-The synthetic regression suite completed without failures or errors. The EAAG production evaluation preserved the measured page count, RDF statement count, and final model triple count across the two pre-sized executions. The measured execution times remained within the current 600-second single-document operational ceiling.
+The synthetic regression suite completed without failures or errors. The EAAG production evaluation preserved the measured page count, RDF statement count, and final model triple count across the two pre-sized executions. The measured execution times remained within the previously documented 600-second single-document operational ceiling.
+
+The 600-second ceiling is treated here as a previously documented internal acceptance criterion. The available records do not establish its approval authority, approval date, or formal authorization history. It is not presented as an externally approved service-level agreement.
 
 The pre-sized RDF statement buffer remains provisionally retained, but its production performance benefit is unproven.
 
-**Acceptance is limited to the validated Loader contract and current single-document operational objective. It does not constitute a claim of demonstrated production-scale batch throughput or overall pipeline performance.**
+**Acceptance is limited to the validated Loader contract for the tested synthetic fixture and the recorded single-document execution results for the evaluated EAAG workload. It does not establish a formally approved service-level commitment, production-scale batch throughput, or overall pipeline performance.**
