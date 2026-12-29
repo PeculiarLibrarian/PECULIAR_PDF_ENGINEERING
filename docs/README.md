@@ -6,9 +6,11 @@ This documentation records the architecture, engineering decisions,
 implementation evidence, performance measurements, and validation results
 of the PECULIAR PDF Runtime.
 
-The project is developed as a controlled, reproducible engineering effort.
-Each processing layer is investigated, optimized, independently validated,
-and documented before integration into the complete pipeline.
+The project follows a documented, reproducibility-oriented engineering
+process. Each processing layer is investigated, optimized where appropriate,
+validated against defined criteria, and documented before integration into
+the complete pipeline. Independent verification is identified separately
+and claimed only where supporting evidence exists.
 
 ## Documentation Structure
 
@@ -16,6 +18,11 @@ and documented before integration into the complete pipeline.
 - `architecture/decisions/`: permanent Architectural Decision Records.
 - `engineering/`: layer-specific engineering records.
   - `engineering/financial-assertions/`: Financial Assertion Expert behaviour, evidence handling, and validation scope.
+  - `engineering/loader/`: PDF Loader baselines, bottleneck analysis, and validation results.
+  - `engineering/reproducibility-and-independent-verification.md`: evidence traceability, reproducibility, and independent verification policy.
+  - `engineering/evidence-record-template.md`: standard record format for benchmarks, experiments, tests, and validation evidence.
+- `requirements/`: business and service-delivery requirements.
+  - `requirements/financial-assertion-extraction-service-delivery-requirements-v0.1.md`: Financial Assertion Extraction Service Delivery Requirements, version 0.1.
 - `benchmarks/`: benchmark methodology and comparable performance evidence.
 
 ## Engineering Governance
